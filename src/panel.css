@@ -1,0 +1,302 @@
+#nine-router-quota-protection {
+  background: var(--color-surface);
+  border: 1px solid var(--color-surface-3);
+  border-radius: 1rem;
+  color: var(--color-text-main);
+  margin-block-end: 1rem;
+  padding: .875rem 1rem;
+}
+
+#nine-router-quota-protection .qg-header,
+#nine-router-quota-protection .qg-footer {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+
+#nine-router-quota-protection .qg-icon {
+  border-radius: 50%;
+  color: var(--color-text-muted);
+  font-size: 1.125rem;
+  padding: .5rem;
+}
+
+#nine-router-quota-protection .qg-copy {
+  flex: 1;
+}
+
+#nine-router-quota-protection h2 {
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+#nine-router-quota-protection p {
+  color: var(--color-text-muted);
+  font-size: .75rem;
+}
+
+#nine-router-quota-protection .qg-switch {
+  appearance: none;
+  background-color: var(--color-surface-3);
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  height: 1.5rem;
+  position: relative;
+  flex: 0 0 2.75rem;
+}
+
+#nine-router-quota-protection .qg-switch::before {
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px #0003;
+  content: "";
+  height: 1.25rem;
+  inset-block-start: .125rem;
+  inset-inline-start: .125rem;
+  position: absolute;
+  transition: inset-inline-start .18s ease;
+  width: 1.25rem;
+}
+
+#nine-router-quota-protection .qg-switch:checked {
+  background: var(--color-primary, #e56a4a);
+}
+
+#nine-router-quota-protection .qg-switch:checked::before {
+  inset-inline-start: 1.375rem;
+}
+
+#nine-router-quota-protection .qg-windows {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-block-start: .875rem;
+}
+
+#nine-router-quota-protection .qg-windows label {
+  display: grid;
+  font-size: .75rem;
+  font-weight: 500;
+  gap: .25rem;
+}
+
+#nine-router-quota-protection .qg-field {
+  align-items: center;
+  border-radius: .625rem;
+  display: flex;
+  gap: .25rem;
+  padding: .35rem .65rem;
+}
+
+#nine-router-quota-protection .qg-field input {
+  appearance: textfield;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: inherit;
+  font: inherit;
+  min-width: 0;
+  padding: 0;
+  width: 5ch;
+}
+
+#nine-router-quota-protection .qg-field input::-webkit-inner-spin-button,
+#nine-router-quota-protection .qg-field input::-webkit-outer-spin-button {
+  appearance: none;
+}
+
+#nine-router-quota-protection .qg-field:focus-within {
+  outline: 2px solid var(--color-primary, #e56a4a);
+  outline-offset: 2px;
+}
+
+#nine-router-quota-protection .qg-field input:focus-visible {
+  outline: 0;
+}
+
+#nine-router-quota-protection .qg-footer {
+  justify-content: space-between;
+  margin-block-start: .5rem;
+}
+
+#nine-router-quota-protection .qg-save {
+  background: var(--color-primary, #e56a4a);
+  border-radius: .625rem;
+  color: #141414;
+  cursor: pointer;
+  font-size: .75rem;
+  font-weight: 600;
+  padding: .4rem .8rem;
+}
+
+#nine-router-quota-protection .qg-save:hover:enabled {
+  filter: brightness(.92);
+}
+
+#nine-router-quota-protection :focus-visible {
+  outline: 2px solid var(--color-primary, #e56a4a);
+  outline-offset: 2px;
+}
+
+#nine-router-quota-protection :disabled {
+  cursor: default;
+  opacity: .6;
+}
+
+#nine-router-quota-protection [hidden] {
+  display: none;
+}
+
+#nine-router-quota-protection .qg-section-title {
+  color: var(--color-text-main);
+  font-size: .75rem;
+  font-weight: 600;
+  margin-block-end: .5rem;
+  width: 100%;
+}
+
+#nine-router-quota-protection .qg-global.qg-disabled {
+  opacity: .8;
+}
+
+#nine-router-quota-protection .qg-accounts {
+  border-block-start: 1px solid var(--color-surface-3);
+  margin-block-start: 1rem;
+  padding-block-start: .875rem;
+}
+
+#nine-router-quota-protection .qg-accounts-heading {
+  margin-block-end: 0;
+}
+
+#nine-router-quota-protection .qg-accounts-toggle {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  gap: .5rem;
+  justify-content: space-between;
+  padding: .1rem 0;
+  text-align: start;
+  width: 100%;
+}
+
+#nine-router-quota-protection .qg-accounts-heading-copy {
+  display: grid;
+  gap: .18rem;
+}
+
+#nine-router-quota-protection .qg-accounts-title {
+  font-size: .75rem;
+  font-weight: 600;
+}
+
+#nine-router-quota-protection .qg-accounts-summary {
+  color: var(--color-text-muted);
+  font-size: .65rem;
+}
+
+#nine-router-quota-protection .qg-accounts-chevron {
+  color: var(--color-text-muted);
+  font-size: 1.15rem;
+  transition: transform .18s ease;
+}
+
+#nine-router-quota-protection .qg-accounts-toggle[aria-expanded="true"] .qg-accounts-chevron {
+  transform: rotate(180deg);
+}
+
+#nine-router-quota-protection .qg-account-list {
+  display: grid;
+  gap: .5rem;
+  margin-block-start: .65rem;
+}
+
+#nine-router-quota-protection .qg-account {
+  align-items: center;
+  background: color-mix(in srgb, var(--color-surface-3) 35%, transparent);
+  border: 1px solid var(--color-surface-3);
+  border-radius: .75rem;
+  display: grid;
+  gap: .5rem;
+  grid-template-columns: minmax(9rem, 1fr) auto minmax(12rem, auto);
+  padding: .6rem .7rem;
+}
+
+#nine-router-quota-protection .qg-account-main {
+  min-width: 0;
+}
+
+#nine-router-quota-protection .qg-account-name {
+  font-size: .75rem;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#nine-router-quota-protection .qg-account-meta {
+  color: var(--color-text-muted);
+  font-size: .65rem;
+  margin-block-start: .2rem;
+}
+
+#nine-router-quota-protection .qg-account > label,
+#nine-router-quota-protection .qg-account-fields label {
+  color: var(--color-text-muted);
+  display: grid;
+  font-size: .65rem;
+  gap: .2rem;
+}
+
+#nine-router-quota-protection .qg-account-toggle {
+  align-items: center;
+  display: flex !important;
+  white-space: nowrap;
+}
+
+#nine-router-quota-protection .qg-account-fields {
+  align-items: end;
+  display: flex;
+  gap: .5rem;
+}
+
+#nine-router-quota-protection .qg-account-fields[hidden] {
+  display: none;
+}
+
+#nine-router-quota-protection .qg-account-toggle input {
+  accent-color: var(--color-primary, #e56a4a);
+}
+
+#nine-router-quota-protection .qg-account .qg-field {
+  background: var(--color-surface);
+  border: 1px solid var(--color-surface-3);
+  padding: .25rem .4rem;
+}
+
+#nine-router-quota-protection .qg-account .qg-field input {
+  width: 4ch;
+}
+
+@media (max-width: 640px) {
+  #nine-router-quota-protection .qg-account {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  #nine-router-quota-protection .qg-account-main {
+    grid-column: 1 / -1;
+  }
+
+  #nine-router-quota-protection .qg-account-toggle {
+    justify-self: start;
+  }
+
+  #nine-router-quota-protection .qg-account-fields {
+    grid-column: 1 / -1;
+  }
+}
